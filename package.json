@@ -24,7 +24,7 @@
     "@upstash/redis": "^1.41.0",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
-    "ai": "^7.0.183",
+    "ai": "^7.1.4",
     "clsx": "^2.1.1",
     "framer-motion": "^15.0.1",
     "googleapis": "^191.0.0",
